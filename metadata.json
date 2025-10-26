@@ -1,0 +1,7 @@
+{
+  "name": "Buscador de Empresas PRO",
+  "description": "Uma aplicação para encontrar informações públicas, contatos e dados de sócios e diretores de qualquer empresa, utilizando a API Gemini com Google Maps para dados precisos e atualizados.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
